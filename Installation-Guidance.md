@@ -1,10 +1,10 @@
 **Installation**
 
-1) Add `rms_mobile_xdk_flutter` in pubspec.yaml
+1) Add `fiuu_mobile_xdk_flutter` in pubspec.yaml
 
 ```
 dependencies:
-  rms_mobile_xdk_flutter: "<put latest release version here>"
+  fiuu_mobile_xdk_flutter: "<put latest release version here>"
 
 ```
 
@@ -13,7 +13,7 @@ dependencies:
 3) Add the following import to dart code of your application
 
 ```dart
-    import 'package:rms_mobile_xdk_flutter/rms_mobile_xdk_flutter.dart';
+    import 'package:fiuu_mobile_xdk_flutter/fiuu_mobile_xdk_flutter.dart';
 ```
 
 
@@ -159,7 +159,7 @@ var paymentDetails = {
 
 ```
 //import package
-import 'package:rms_mobile_xdk_flutter/rms_mobile_xdk_flutter.dart';
+import 'package:fiuu_mobile_xdk_flutter/fiuu_mobile_xdk_flutter.dart';
 
 //start payment
 String result = await MobileXDK.start(paymentDetails);
